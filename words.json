@@ -1,5 +1,5 @@
 [
-  "X", "X", "X", "X",
+  "SPECS", "X", "X", "X",
   "VIALS", "SHORE", "BRICK", "X",
   "WATER", "GRIND", "INPUT", "PROOF",
   "CAPEX", "TONNE", "HIRES", "PHASE",
@@ -10,6 +10,6 @@
   "COLOR", "WAVES", "NOTES", "MACRO",
   "EVENT", "LIMES", "SLACK", "OXIDE",
   "WASTE", "GREEN", "YIELD", "PAINT",
-  "ALGAE", "MINED", "METAL", "SPECS",
+  "ALGAE", "SPRAY", "METAL", "MINED",
   "FUNDS", "SITES", "PIVOT", "MACRO"
 ]
